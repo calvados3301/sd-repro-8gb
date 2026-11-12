@@ -1,0 +1,1 @@
+original (strength=0) | strength=0.2 | strength=0.5 | strength=0.8

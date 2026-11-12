@@ -1,0 +1,22 @@
+# 本地环境与体积较大的产物，不入库
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# 模型权重与数据集（见 README「快速开始」自行准备）
+models/
+data/
+dl/
+lora-butterfly/
+
+# 检查点与拼图前的单张素材
+out/*.pt
+out/dit_lora_butterfly*/
+out/dit_lora_butterfly_rc/
+
+# 日志与系统文件
+*.log
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/

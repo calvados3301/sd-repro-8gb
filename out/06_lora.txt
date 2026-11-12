@@ -1,0 +1,3 @@
+列: base | lora@0.6 | lora@1.0
+行1: a photo of a Monarch butterfly
+行2: a photo of a Blue Morpho butterfly on a green leaf

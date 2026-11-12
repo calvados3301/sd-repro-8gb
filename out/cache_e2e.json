@@ -1,0 +1,34 @@
+[
+  {
+    "strategy": "nocache",
+    "hit_pos": 0.0,
+    "false_hit_neg": 0.0,
+    "answer_acc": 1.0,
+    "avg_latency_ms": 917.4550957149929,
+    "gen_tokens": 586
+  },
+  {
+    "strategy": "exact",
+    "hit_pos": 0.0,
+    "false_hit_neg": 0.0,
+    "answer_acc": 1.0,
+    "avg_latency_ms": 907.8877872890896,
+    "gen_tokens": 586
+  },
+  {
+    "strategy": "semantic",
+    "hit_pos": 0.2,
+    "false_hit_neg": 0.13333333333333333,
+    "answer_acc": 0.9555555555555556,
+    "avg_latency_ms": 747.8624025980631,
+    "gen_tokens": 479
+  },
+  {
+    "strategy": "semantic+verify",
+    "hit_pos": 0.2,
+    "false_hit_neg": 0.13333333333333333,
+    "answer_acc": 0.9555555555555556,
+    "avg_latency_ms": 786.7474397023519,
+    "gen_tokens": 495
+  }
+]

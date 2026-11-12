@@ -1,0 +1,3 @@
+DDIM: 3.30s @ 25 steps
+Euler: 2.62s @ 25 steps
+DPM++: 2.53s @ 25 steps
