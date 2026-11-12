@@ -259,7 +259,7 @@ SD1.5 的 CLIP 文本编码器把中文 token 当噪声。要中文须换 SDXL/S
 
 ## 4. 语义缓存
 
-### 4.1 阈值扫描（图 `out/15_cache_curve.png`，数据 `out/07_cache_sweep.csv`）
+### 4.1 阈值扫描（图 `out/15_cache_curve.png`，数据 `out/07_cache_sweep.csv`，τ 扫 0.02–0.50）
 
 测试集：15 条缓存客服问题 + 30 条改写（该命中）+ 15 条"形似神不似"陷阱（不该命中）+ 3 条 OOD。
 
